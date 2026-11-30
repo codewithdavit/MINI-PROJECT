@@ -1,0 +1,8 @@
+# FastAPI ML Service dependencies
+# Install with: pip install -r requirements.txt
+
+fastapi>=0.104.0      # Web framework for building APIs
+uvicorn>=0.24.0       # ASGI server to run FastAPI
+scikit-learn>=1.2.0   # For loading the trained model
+joblib>=1.2.0         # For loading the saved model file
+python-multipart>=0.0.6  # For handling form data

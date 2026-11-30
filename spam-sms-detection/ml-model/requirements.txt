@@ -1,0 +1,7 @@
+# Python dependencies for ML model training
+# Install with: pip install -r requirements.txt
+
+pandas>=1.5.0          # Data manipulation and analysis
+scikit-learn>=1.2.0    # Machine learning library (TF-IDF, Naive Bayes, metrics)
+numpy>=1.21.0          # Numerical computing
+joblib>=1.2.0          # For saving/loading the trained model
